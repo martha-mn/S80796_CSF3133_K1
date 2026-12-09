@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+     <!-- Fixed Vertical Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <div class="main-content">
+
+        <!-- Transparent Image Text Banner -->
+        <header class="banner">
+            <img src="banner1.jpg" alt="Students exercising at KampusFit Club">
+            <div class="banner-text">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Together, Healthier Every Semester</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="page-section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is our campus fitness and wellness community dedicated to helping students
+                stay active, build healthy routines, and relieve academic stress through guided group workouts,
+                cardio sessions, and strength training.
+            </p>
+        </section>
+
+        <!-- Coach Profile Card Section -->
+        <section id="coach" class="page-section">
+            <h2>Meet Our Coach</h2>
+            <div class="profile-card">
+                <img src="coach.jpg" alt="Coach Daniel Hakim" class="profile-img">
+                <h3>Coach Daniel Hakim</h3>
+                <p class="coach-title">Certified Strength &amp; Conditioning Trainer</p>
+                <p class="coach-desc">
+                    With 6 years of university athletic coaching experience, Coach Daniel specializes in
+                    beginner-friendly functional fitness, mobility, and endurance training.
+                </p>
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+                </div>
+                <button type="button" class="contact-btn" onclick="alert('Contact Coach Daniel at daniel.fit@kampus.edu.my')">Contact</button>
+            </div>
+        </section>
+
+        <!-- Join Section with Progress Bar and Form on Image -->
+        <section id="join" class="page-section">
+            <h2>Join KampusFit</h2>
+
+            <!-- Progress Bar Above the Form -->
+            <div class="progress-wrapper">
+                <div class="progress-container">
+                    <div class="progress-bar" id="form-progress">0%</div>
+                </div>
+                <p id="progress-status" class="status-text"></p>
+            </div>
+
+            <!-- Sign-Up Form Placed Over Background Image -->
+            <div class="form-bg">
+                <form id="membership-form" class="signup-form">
+                    <h3>Membership Registration</h3>
+
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" class="tracked-field" placeholder="Enter your full name" required>
+
+                    <label for="email">E-mail Address</label>
+                    <input type="email" id="email" name="email" class="tracked-field" placeholder="Enter your student email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="tracked-field" placeholder="e.g. 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" class="tracked-field" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="cardio">Cardio &amp; HIIT</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="yoga">Yoga &amp; Mobility</option>
+                        <option value="running">Campus Running Club</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Submit Application</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
