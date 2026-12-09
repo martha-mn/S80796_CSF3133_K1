@@ -1,4 +1,4 @@
-/* --- Automatic Slideshow --- */
+// Automatic slideshow //
 let slideIndex = 0;
 function showSlides() {
     let slides = document.getElementsByClassName("slide");
@@ -14,7 +14,7 @@ function showSlides() {
 }
 showSlides();
 
-/* --- Volunteer Registration Progress Bar --- */
+// Volunteer registration progress bar //
 let progress = 0;
 const bar = document.getElementById("bar");
 const joinBtn = document.getElementById("join");
@@ -45,7 +45,7 @@ resetBtn.addEventListener("click", function () {
     joinBtn.disabled = false;
 });
 
-/* --- Independent Collapsible FAQ Sections --- */
+//Independent Collapsible FAQ Sections 
 const collapsibles = document.querySelectorAll(".collapsible");
 
 // Loop through every FAQ button so each opens/closes independently
