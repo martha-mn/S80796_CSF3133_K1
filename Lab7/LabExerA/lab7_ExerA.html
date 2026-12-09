@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+
+<!-- Error1 (Line 39): "slides" in document.getElementsByClassName should be "slide" -->
+<!-- Error2 (Line 45): missing -1 in slides[slideIndex-1] -->
+<!-- Error3 (Line 54): "Join" should be "join" -->
+<!-- Error4 (Line 58): "collapsible" should be ".collapsible" -->
+
+<body>
+
+    <!-- Left Side Navigation -->
+    <nav class="sidenav">
+        <a href="#top">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav> 
+
+    <!-- Main Content Wrapper -->
+    <div class="main-content" id="top">
+        <div class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </div>
+
+        <!-- Automatic Slideshow Section -->
+        <div id="gallery">
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </div>
+
+        <!-- Volunteer Registration Progress Section -->
+        <section id="registration">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <button id="join">Join as Volunteer</button>
+            <button id="reset">Reset</button>
+            <p id="status-msg"></p>
+        </section>
+
+        <!-- Frequently Asked Questions Section -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <!-- Two Additional FAQ Items -->
+            <button class="collapsible">What should I bring on the day?</button>
+            <div class="content"><p>Bring a reusable water bottle, hat, sunscreen, and comfortable closed-toe shoes.</p></div>
+
+            <button class="collapsible">Will e-certificates and meals be provided?</button>
+            <div class="content"><p>Yes, all registered volunteers will receive packed lunch and an official UMT e-certificate.</p></div>
+        </section>
+    </div>
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
