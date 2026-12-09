@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaMart | Online Store</title>
+    <link rel="stylesheet" href="modal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <div class="brand-logo">NovaMart</div>
+        <a href="#home">Home</a>
+        <a href="#featured">Featured Deals</a>
+        <a href="#rewards">Free Shipping</a>
+        <a href="#faq">Store FAQs</a>
+        <a href="#founder">Store Founder</a>
+        <a href="#member-login">Member Login</a>
+    </nav>
+
+    <!-- MAIN CONTENT WRAPPER -->
+    <main class="main-content">
+
+        <!-- TRANSPARENT IMAGE TEXT -->
+        <section id="home" class="hero-section">
+            <div class="image-container">
+                <img src="banner.jpg" alt="NovaMart Online Store Banner">
+                <div class="overlay-text">
+                    <h1>Welcome to NovaMart</h1>
+                    <p>Everyday Tech, Lifestyle &amp; Essentials Delivered to Your Door</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AUTOMATIC SLIDESHOW -->
+        <section id="featured" class="card-section">
+            <h2>Featured Products &amp; Seasonal Deals</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="slide1.jpg" alt="Wireless Headphones">
+                    <div class="slide-caption">Wireless Noise-Cancelling Headphones — $89</div>
+                </div>
+                <div class="slide fade">
+                    <img src="slide2.jpg" alt="Smart Fitness Watch">
+                    <div class="slide-caption">Smart Fitness Watch Pro — $129</div>
+                </div>
+                <div class="slide fade">
+                    <img src="slide3.jpg" alt="Minimalist Backpack">
+                    <div class="slide-caption">Everyday Tech Backpack — $59</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRESS BAR -->
+        <section id="rewards" class="card-section">
+            <h2>Free Express Shipping Progress</h2>
+            <p id="shipping-status">Add items to unlock <strong>Free Express Shipping</strong> ($100 goal)!</p>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar">0%</div>
+            </div>
+            <div class="button-group">
+                <button id="increase-progress" class="btn-primary">Add Item (+$20)</button>
+                <button id="reset-progress" class="btn-secondary">Reset Cart</button>
+            </div>
+        </section>
+
+        <!-- COLLAPSIBLE SECTION -->
+        <section id="faq" class="card-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible">How long does shipping take?</button>
+            <div class="collapsible-content">
+                <p>Standard shipping takes 3–5 business days. Orders over $100 qualify for free 2-day express delivery.</p>
+            </div>
+
+            <button class="collapsible">What is your return and refund policy?</button>
+            <div class="collapsible-content">
+                <p>We offer a hassle-free 30-day return policy on all unused items in their original packaging.</p>
+            </div>
+
+            <button class="collapsible">Which payment methods do you accept?</button>
+            <div class="collapsible-content">
+                <p>We accept Visa, Mastercard, American Express, PayPal, Apple Pay, and Online Banking.</p>
+            </div>
+        </section>
+
+        <!-- PROFILE CARD  -->
+        <section id="founder" class="card-section">
+            <h2>Meet Our Store Curator</h2>
+            <div class="profile-card">
+                <div class="card-header">
+                    <h3>Store Founder</h3>
+                </div>
+                <img src="founder.jpg" alt="Alex Mercer" class="profile-image">
+                <h3 class="profile-name">Alex Mercer</h3>
+                <p class="profile-title">Founder &amp; Head of Product Curation</p>
+                <p class="profile-description">Passionate about bringing affordable, high-quality gadgets and modern lifestyle gear to shoppers worldwide.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Website"><i class="fa fa-globe"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                </div>
+                <button class="contact-btn">Message Curator</button>
+            </div>
+        </section>
+
+        <!-- FORM ON IMAGE -->
+        <section id="member-login" class="form-section">
+            <div class="form-bg-container">
+                <img src="member-bg.jpg" alt="VIP Member Background">
+                <div class="form-container">
+                    <h2>VIP Member Login</h2>
+                    <p class="form-subtitle">Sign in for 15% off your next order</p>
+                    <form action="#" method="post">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+                        <button type="submit">Sign In</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="modal.js"></script>
+</body>
+</html>
