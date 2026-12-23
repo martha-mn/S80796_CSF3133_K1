@@ -1,0 +1,79 @@
+/* TODO: fonts and colours */
+:root {
+  --brand-primary: #0b336c;
+  --brand-secondary: #145da0;
+  --brand-accent: #f4a261;
+  --brand-dark: #1f2933;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #212529;
+  background-color: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  position: relative;
+}
+
+/* TODO: page header and hero text */
+.page-header {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  color: #ffffff;
+  text-align: center;
+  padding: 3.5rem 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero-header {
+  background-image: linear-gradient(135deg, #4C1D95 0%, #1E1B4B 100%);
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+
+.hero-graphic-card {
+  background-color: #17143B;
+}
+
+
+/* TODO: at least one hover effect */
+.custom-navbar {
+  background-color: var(--brand-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.custom-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom-color: var(--brand-accent);
+}
+
+/* TODO: footer */
+.custom-modal-header,
+.custom-footer {
+  background-color: var(--brand-dark);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
